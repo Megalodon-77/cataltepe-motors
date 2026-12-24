@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://megalodon-77.github.io/cataltepe-motors/sitemap.xml
